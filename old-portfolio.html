@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anshuman-Portfolio</title>
+
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+        }
+body{
+    background-color: rgb(35, 35, 172);
+    color: white;
+    font-family: poppins, sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    background-color: rgb(22, 55, 137);
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    list-style: none;
+    margin: 0 24px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: rgb(183, 183, 240);
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+.left{
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.firstSection{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 120px 0;
+}
+.firstSection div{
+   width: 30%;
+}
+
+.leftSection{
+   margin: 70px 0;
+    font-size: 3rem;
+}
+.rightSection{
+    width: 80%;
+}
+.purple{
+    color: rgb(210, 38, 223);
+}
+.text-gray{
+    color: rgb(183, 183, 240);
+    font-size: 1.2rem;
+}
+
+#element{
+     color: rgb(210, 38, 223);
+}
+.secondSection{
+    max-width: 80vw;
+    margin: auto;
+    height: 80vh;
+}
+.secondSection h1{
+    font-size: 2.5rem;
+}
+.secondSection .box{
+    width: 80vw;
+    height: 2px;
+    margin: 56px 0;
+    background-color: rgb(203, 203, 205);
+    display: flex;
+}
+.secondSection .vertical{
+    height: 93px;
+    width: 2px;
+    background-color: rgb(203, 203, 205);
+    margin: 0 200px;
+}
+
+
+.vertical-Text{
+    width: 150px;
+    position: relative;
+    top: 86px;
+
+}
+.vertical-desc{
+    width: 150px;
+    position: relative;
+    top: 86px;
+
+}
+.vertical-desc{
+    width: 150px;
+    position: relative;
+    top: 86px;
+
+}
+.vertical-desc{
+    width: 150px;
+    position: relative;
+    top: 86px;
+
+}
+.vertical-desc{
+    width: 150px;
+    position: relative;
+    top: 86px;
+
+}
+.vertical-desc{
+    width: 150px;
+    position: relative;
+    top: 86px;
+
+}
+footer{
+    background-color: rgb(109, 37, 203);
+    height: 235px;
+    margin-top: 100px;
+}
+.footer{
+    display: flex;
+    padding: 23px 122px;
+    justify-content: space-evenly;
+}
+
+.footer ul{
+    list-style: none;
+}
+.footer > div{
+    width: 223px;
+}
+footer .bottom-footer{
+    text-align: center; 
+    margin-top: 20px;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="left">Anshuman's Portfolio</div>
+
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About Me</a></li>
+                    <li><a href="/">Projects</a></li>
+                    <li><a href="/">Contact Me</a></li>
+
+                </ul>
+                
+        </nav>
+    </header>
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">
+                Hi, I'm <span class="purple">Anshuman</span> 
+                and I am a passionate  <br>
+                <span id="element"></span>
+            </div>
+            <div class="rightSection">
+                <img src="" alt="">
+        </section>
+
+        <section class="secondSection">
+            <span class="text-gray">What skills I have</span>
+        <h1>Skills</h1>
+
+        <div class="box">
+            <div class="vertical-Text">
+                embedded systems knowledge with microcontrollers like Arduino and Raspberry Pi
+            </div>
+            <div class="vertical-desc">
+                Experience in programming languages such as C, C++, and Python for IoT applications
+            </div>
+            <div class="vertical-desc">
+                Familiarity with IoT communication protocols like MQTT, CoAP, and HTTP
+            </div>
+            <div class="vertical-desc">
+                Knowledge of cloud platforms such as AWS IoT, Azure IoT, or Google Cloud IoT
+            </div>
+            <div class="vertical-desc">
+                Understanding of cybersecurity principles and best practices for IoT devices
+            </div>
+            <div class="vertical-desc">
+                Ability to design and implement IoT solutions, including sensor integration and data analytics
+            </div>
+
+        </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="footer-first">
+                <h3>Anshuman's portfolio</h3>
+            </div>
+            <div class="footer-second">
+                <ul>
+                    <li>Home</li>
+                    <li>About Me</li>
+                    <li>Projects</li>
+                    <li>Contact Me</li>
+                </ul>
+            </div>
+            <div class="footer-third">
+                <ul>
+                    <li>LinkedIn</li>
+                    <li>GitHub</li>
+                    <li>Twitter</li>
+                    <li>Instagram</li>
+                </ul>
+            </div>
+            <div class="footer-fourth">
+                <ul>
+                    <li>Terms of Service</li>
+                    <li>Privacy Policy</li>
+                    <li>Cookie Policy</li>
+                </ul>
+            </div>
+            </div>
+            <div class="bottom-footer">
+                <p>&copy; 2024 Anshuman's Portfolio. All rights reserved.</p>
+
+    </footer>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+     <script>
+    var typed = new Typed('#element', {
+      strings: ['IoT Engineer', 'about Cybersecurity', 'about Networking', 'Tech Enthusiast'],
+      typeSpeed: 50,
+    });
+  </script>
+</body>
+</body>
+</html>
